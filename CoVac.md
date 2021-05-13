@@ -1,0 +1,2 @@
+Welcome to the CoVac wiki!
+CoVac is an android application which focuses on getting vaccination slot information by entering pincode and manually navigating over states and checking district vaccine availability.
